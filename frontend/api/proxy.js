@@ -1,5 +1,5 @@
-const BACKEND_URL = (process.env.BACKEND_URL || 'https://multi-clinic-management-system.onrender.com').replace(/\/+$/, '');
-const ALLOWED_ORIGIN = process.env.BACKEND_ALLOWED_ORIGIN || 'https://multi-clinic-management-system.vercel.app';
+const BACKEND_URL = (process.env.BACKEND_URL || 'https://clinova-backend-five.vercel.app').replace(/\/+$/, '');
+const ALLOWED_ORIGIN = process.env.BACKEND_ALLOWED_ORIGIN || 'https://clinova-clinic-one.vercel.app';
 const HOP_BY_HOP = new Set(['host', 'origin', 'referer', 'connection', 'content-length', 'accept-encoding']);
 
 export const config = {
