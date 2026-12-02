@@ -165,4 +165,5 @@ MIT. Based on an open source hospital management template by Niraj Kumar (see `L
 - **Portfolio:** https://mustafa-mahmoud.vercel.app/
 - **GitHub:** https://github.com/mustafaelzoghby
 - **Email:** mustafaelzoghby7@gmail.com
+- **Phone:** 01063636663
 - **WhatsApp / Phone:** +20 109 342 1310

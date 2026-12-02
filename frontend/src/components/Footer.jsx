@@ -33,6 +33,7 @@ const Footer = () => {
         <div>
           <p className='text-xl font-medium mb-5'>{t('footer.getInTouch')}</p>
           <ul className='flex flex-col gap-2 text-gray-600'>
+            <li><a href='tel:+201063636663' className='hover:text-primary' dir='ltr'>01063636663</a></li>
             <li><a href='tel:+201093421310' className='hover:text-primary' dir='ltr'>+20 109 342 1310</a></li>
             <li><a href='mailto:mustafaelzoghby7@gmail.com' className='hover:text-primary'>mustafaelzoghby7@gmail.com</a></li>
             <li><Link to='/contact' className='hover:text-primary'>{t('footer.branchInfo')}</Link></li>

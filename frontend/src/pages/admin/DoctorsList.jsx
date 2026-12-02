@@ -12,7 +12,7 @@ const DoctorsList = () => {
 
     const { doctors, changeAvailability, aToken, getAllDoctors } = useContext(AdminContext)
     const { t } = useTranslation()
-    const backendUrl = import.meta.env.VITE_BACKEND_URL
+    const backendUrl = import.meta.env.VITE_BACKEND_URL || ''
     const [photoDoc, setPhotoDoc] = useState(null) // { id, file }
     const [busy, setBusy] = useState(false)
     const [delDoc, setDelDoc] = useState(null) // { id, name, info } info = null while loading

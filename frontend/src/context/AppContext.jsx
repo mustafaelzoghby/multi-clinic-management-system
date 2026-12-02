@@ -13,7 +13,7 @@ const AppContextProvider = (props) => {
     const [currency, setCurrency] = useState(import.meta.env.VITE_CURRENCY || 'EGP')
     const [paymentMethods, setPaymentMethods] = useState([])
     const currencySymbol = currency + ' '
-    const backendUrl = import.meta.env.VITE_BACKEND_URL
+    const backendUrl = import.meta.env.VITE_BACKEND_URL || ''
 
     // Month names come from the active i18n language; components re-render on language change
     const monthKeys = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]

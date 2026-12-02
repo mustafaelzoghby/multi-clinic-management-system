@@ -11,7 +11,7 @@ import { paymentLabel } from '../../utils/paymentApps'
 const StaffPayments = () => {
     const navigate = useNavigate()
     const { t } = useTranslation()
-    const backendUrl = import.meta.env.VITE_BACKEND_URL
+    const backendUrl = import.meta.env.VITE_BACKEND_URL || ''
     const staffToken = localStorage.getItem('staffToken')
     const [items, setItems] = useState([])
     const [loading, setLoading] = useState(true)

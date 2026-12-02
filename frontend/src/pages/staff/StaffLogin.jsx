@@ -7,7 +7,7 @@ import { toastApiError, translateApiMessage } from '../../utils/apiError'
 
 const StaffLogin = () => {
     const navigate = useNavigate()
-    const backendUrl = import.meta.env.VITE_BACKEND_URL
+    const backendUrl = import.meta.env.VITE_BACKEND_URL || ''
 
     const [loading, setLoading] = useState(false)
     const { t } = useTranslation()

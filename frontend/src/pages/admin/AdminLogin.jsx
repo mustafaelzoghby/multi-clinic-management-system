@@ -14,7 +14,7 @@ const AdminLogin = () => {
     const [password, setPassword] = useState('')
 
     const navigate = useNavigate()
-    const backendUrl = import.meta.env.VITE_BACKEND_URL
+    const backendUrl = import.meta.env.VITE_BACKEND_URL || ''
 
     const { setDToken } = useContext(DoctorContext)
     const { t } = useTranslation()

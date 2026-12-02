@@ -9,7 +9,7 @@ import { toastApiError, translateApiMessage } from '../../utils/apiError'
 const StaffDashboard = () => {
     const navigate = useNavigate()
     const { t, i18n } = useTranslation()
-    const backendUrl = import.meta.env.VITE_BACKEND_URL
+    const backendUrl = import.meta.env.VITE_BACKEND_URL || ''
 
     const staffToken = localStorage.getItem('staffToken')
     const staffName = localStorage.getItem('staffName') || t('staff.staffFallback')

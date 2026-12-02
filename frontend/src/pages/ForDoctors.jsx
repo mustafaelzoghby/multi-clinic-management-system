@@ -64,9 +64,14 @@ const ForDoctors = () => {
             <div id='contact' className='mt-16 bg-[#F5F7FF] rounded-2xl p-10 text-center'>
                 <h2 className='text-2xl font-medium text-[#262626]'>{t.contactH}</h2>
                 <p className='text-sm text-gray-500 mt-3'>{t.contactP}</p>
-                <a href='mailto:mustafaelzoghby7@gmail.com' className='inline-block bg-primary text-white px-8 py-3 rounded-full mt-6 text-sm font-medium'>
-                    {t.contactBtn}
-                </a>
+                <div className='flex flex-wrap justify-center gap-3 mt-6'>
+                    <a href='mailto:mustafaelzoghby7@gmail.com' className='inline-block bg-primary text-white px-8 py-3 rounded-full text-sm font-medium'>
+                        {t.contactBtn}
+                    </a>
+                    <a href='tel:+201063636663' dir='ltr' className='inline-block border border-primary text-primary px-8 py-3 rounded-full text-sm font-medium'>
+                        01063636663
+                    </a>
+                </div>
             </div>
         </div>
     )
