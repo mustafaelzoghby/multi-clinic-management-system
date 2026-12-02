@@ -64,6 +64,8 @@ const Contact = () => {
           <p className='text-gray-500'>
             {t('contact.emailUs')}{' '}
             <a href='mailto:mustafaelzoghby7@gmail.com' className='text-primary hover:underline'>mustafaelzoghby7@gmail.com</a>
+            {' · '}
+            <a href='tel:+201093421310' className='text-primary hover:underline' dir='ltr'>+20 109 342 1310</a>
           </p>
 
           <p className='text-gray-500'>
