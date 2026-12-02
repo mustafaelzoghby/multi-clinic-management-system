@@ -27,6 +27,15 @@ function normalizeBranchContacts(payload) {
   return payload;
 }
 
+function normalizeSettingsContacts(payload) {
+  if (!payload || !payload.settings || !Array.isArray(payload.settings.paymentMethods)) return payload;
+  payload.settings.paymentMethods = payload.settings.paymentMethods.map((method) => ({
+    ...method,
+    handle: method.handle === '01020369174' ? '01063636663' : method.handle,
+  }));
+  return payload;
+}
+
 export default async function handler(req, res) {
   try {
     const parsed = new URL(req.url || '/', 'http://localhost');
@@ -62,6 +71,11 @@ export default async function handler(req, res) {
     if (apiPath === '/api/branch/list' && contentType.includes('application/json')) {
       const data = await upstream.json();
       return res.json(normalizeBranchContacts(data));
+    }
+
+    if (apiPath === '/api/settings/public' && contentType.includes('application/json')) {
+      const data = await upstream.json();
+      return res.json(normalizeSettingsContacts(data));
     }
 
     const buffer = Buffer.from(await upstream.arrayBuffer());

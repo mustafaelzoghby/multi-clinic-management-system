@@ -4,7 +4,7 @@
 
 A full-stack web app for clinics with several branches and several specialties. A patient requests an appointment at a branch, the receptionist approves it, the doctor runs the visit and writes a prescription, and the patient gets it as a PDF. The admin manages doctors, branches and settings.
 
-**Live demo:** https://multi-clinic-management-system.vercel.app
+**Live demo:** https://clinova-clinic-one.vercel.app
 The API runs on a free Render plan, so the first request after a quiet period can take up to a minute.
 
 <!-- Demo video: add the link here once it is uploaded -->
