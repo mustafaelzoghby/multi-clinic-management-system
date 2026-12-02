@@ -150,8 +150,9 @@ GitHub Actions runs both on every push to `main` and on pull requests.
 
 ## Deployment
 
-- Frontend: any static host. `frontend/vercel.json` already rewrites all paths to the app for Vercel. Set `VITE_BACKEND_URL` in the host settings.
-- Backend: any Node host. Set the environment variables above.
+- **Frontend (Vercel):** `frontend/vercel.json` handles SPA routing and `/api/*` proxying via `frontend/api/proxy.js`. Set `BACKEND_URL` in Vercel Project Settings -> Environment Variables if using your own backend.
+- **Backend (Render Blueprint):** `render.yaml` at the repo root configures `clinova-backend` (`npm install` -> `npm start`). In Render, choose **New -> Blueprint**, connect this repository, and fill in `MONGODB_URI`, `ADMIN_PASSWORD_HASH`, and `CLOUDINARY_*`.
+- **Seed Database:** Run `cd backend && npm run seed` (with `MONGODB_URI` set in `backend/.env`) to create branches, clinic settings (`EGP`, InstaPay/Vodafone Cash), 6 doctors, 2 receptionists, and a demo patient (`Clinova@2026` default password, override with `SEED_DEFAULT_PASSWORD`).
 
 ## License
 

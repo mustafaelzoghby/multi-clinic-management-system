@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: clinova-backend
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DB_NAME
+        value: clinova
+      - key: CURRENCY
+        value: EGP
+      - key: CORS_ORIGINS
+        value: https://clinova-clinic-one.vercel.app
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        value: mustafaelzoghby7@gmail.com
+      - key: ADMIN_PASSWORD_HASH
+        sync: false
+      - key: CLOUDINARY_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_SECRET_KEY
+        sync: false
